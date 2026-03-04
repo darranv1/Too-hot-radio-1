@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Too Hot Radio</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#0b0b12;color:#fff;text-align:center}
+.live-bar{background:#ff0000;padding:8px;font-weight:bold}
+h1{color:#ff1a1a;text-shadow:0 0 20px #ff0000}
+.hero{padding:40px 20px}
+.player{margin:30px auto}
+button{background:#ff0000;color:#fff;border:none;padding:12px 20px;font-weight:bold;cursor:pointer}
+.socials a{display:inline-block;margin:8px;padding:8px 14px;border:2px solid #ff0000;color:#fff;text-decoration:none}
+.day{background:#111;margin:10px auto;max-width:700px;padding:12px;cursor:pointer;border:1px solid #ff0000}
+.shows{display:none;background:#fff;color:#000;padding:10px}
+.show{padding:6px 0;border-bottom:1px solid #ddd;text-align:left}
+.contact{padding:40px 20px}
+.chat{position:fixed;bottom:20px;right:20px;background:#ff0000;padding:12px 16px;border-radius:20px;cursor:pointer}
+</style>
+</head>
+
+<body>
+
+<div class="live-bar">🔴 TOO HOT RADIO LIVE</div>
+
+<div class="hero">
+<h1>🔥 TOO HOT RADIO</h1>
+<p>Home of the Heat • 70+ DJs Worldwide • 24/7</p>
+
+<div class="player">
+<button onclick="document.getElementById('radio').play()">▶ PLAY LIVE</button>
+<p>LIVE STREAM • 320kbps</p>
+</div>
+
+<audio id="radio">
+<source src="https://stream.toohotradio.net/320" type="audio/mpeg">
+</audio>
+
+<div class="socials">
+<a href="https://www.tiktok.com/@toohot.radio" target="_blank">TikTok</a>
+<a href="https://www.mixcloud.com/TooHotRadio/" target="_blank">Mixcloud</a>
+<a href="https://www.instagram.com/too_hot_radio" target="_blank">Instagram</a>
+<a href="https://www.facebook.com/share/1Hu3wYBnKy/?mibextid=wwXIfr" target="_blank">Facebook</a>
+</div>
+</div>
+
+<h2>WEEKLY SCHEDULE</h2>
+
+<div class="day" onclick="toggle(this)">Monday</div>
+<div class="shows">
+<div class="show">00:00-03:00 Dadadub Show - Wasabi</div>
+<div class="show">07:00-08:00 Deeper States - David Newton</div>
+<div class="show">09:00-10:00 Global Groove - Fab Delia</div>
+<div class="show">10:00-12:00 The Rise - Marcus Leeder</div>
+<div class="show">12:00-14:00 Alternative Electronic - Oscillate</div>
+<div class="show">16:00-17:00 Red Series - Carlos-Alicea</div>
+<div class="show">17:00-19:00 Dance Vibes - DJ Astro</div>
+<div class="show">19:00-20:00 After Dark - DJ VEX</div>
+<div class="show">20:00-22:00 Mondays with ATØN</div>
+<div class="show">22:00-00:00 Drum & Bass Show - Paniro Noir</div>
+</div>
+
+<div class="day" onclick="toggle(this)">Tuesday</div>
+<div class="shows">
+<div class="show">00:00-02:00 Crates from the States</div>
+<div class="show">02:00-04:00 Tuesday Beats - Dani</div>
+<div class="show">07:00-08:00 Deeper States</div>
+<div class="show">09:00-11:00 Balearic Breeze</div>
+<div class="show">12:00-13:00 Just DJ Rush Hour</div>
+<div class="show">13:00-15:00 Groove To The Rhythm</div>
+<div class="show">15:00-17:00 Deep Vibes</div>
+<div class="show">17:00-19:00 Banging Beats USA</div>
+<div class="show">19:00-21:00 Tuesday Vibes</div>
+<div class="show">21:00-22:00 Trance Anthems</div>
+<div class="show">22:00-23:00 The Dub Show</div>
+<div class="show">23:00-00:00 Sonic Drifts</div>
+</div>
+
+<div class="day" onclick="toggle(this)">Wednesday</div>
+<div class="shows">
+<div class="show">00:00-02:00 Trance Anthems</div>
+<div class="show">07:00-08:00 Deeper States</div>
+<div class="show">10:00-11:00 Constellations</div>
+<div class="show">12:00-14:00 Just DJ House</div>
+<div class="show">17:00-19:00 Can’t Stop Progress</div>
+<div class="show">19:00-21:00 Progression Wednesday</div>
+<div class="show">21:00-22:00 Organic Wednesday</div>
+<div class="show">22:00-00:00 Eta Dread</div>
+</div>
+
+<div class="day" onclick="toggle(this)">Thursday</div>
+<div class="shows">
+<div class="show">02:00-04:00 After Hours Wolf Flow</div>
+<div class="show">05:00-06:00 Bait & Switch</div>
+<div class="show">07:00-08:00 Thursday Stir</div>
+<div class="show">08:00-10:00 Future Flashbacks</div>
+<div class="show">14:00-15:00 Getting Mixedup</div>
+<div class="show">15:00-16:00 Deep Vibes</div>
+<div class="show">16:00-18:00 Funky House</div>
+<div class="show">18:00-20:00 House Arrest</div>
+<div class="show">20:00-22:00 Foxxy DJ</div>
+<div class="show">22:00-00:00 Urban Hits Remix</div>
+</div>
+
+<div class="day" onclick="toggle(this)">Friday</div>
+<div class="shows">
+<div class="show">01:00-03:00 Filthy Friday BOSS K</div>
+<div class="show">03:00-04:00 DJ Shaunic</div>
+<div class="show">07:00-08:00 Garage Sounds</div>
+<div class="show">09:00-11:00 Groove First</div>
+<div class="show">12:00-14:00 Sunshine Hours</div>
+<div class="show">14:00-18:00 Wide Awake</div>
+<div class="show">18:00-20:00 Dance Floor Fillers</div>
+<div class="show">20:00-22:00 Filthy Friday Session</div>
+<div class="show">22:00-00:00 Filthy Friday</div>
+</div>
+
+<div class="day" onclick="toggle(this)">Saturday</div>
+<div class="shows">
+<div class="show">00:00-01:00 EDM Sessions</div>
+<div class="show">07:00-08:00 Deeper States</div>
+<div class="show">09:00-10:00 Audio Expozuur</div>
+<div class="show">10:00-11:00 Back To The Kitchen</div>
+<div class="show">11:00-12:00 Saturday Morning</div>
+<div class="show">12:00-14:00 Sinful Saturday</div>
+<div class="show">14:00-16:00 Sinful Saturday</div>
+<div class="show">16:00-18:00 Sinful Saturday</div>
+<div class="show">18:00-20:00 Organic Progressive</div>
+<div class="show">20:00-22:00 D!-Tech / Rob Lloyd</div>
+<div class="show">22:00-00:00 Sinful Saturday Binzo</div>
+</div>
+
+<div class="day" onclick="toggle(this)">Sunday</div>
+<div class="shows">
+<div class="show">00:00-02:00 Adventures in Sin</div>
+<div class="show">02:00-04:00 Soulful Sunday</div>
+<div class="show">07:00-09:00 Loading Sunday</div>
+<div class="show">09:00-11:00 Soulful Sunday</div>
+<div class="show">11:00-12:00 Groove Foundation</div>
+<div class="show">12:00-13:00 DNB Rollers</div>
+<div class="show">13:00-14:00 Shaun Fenn Show</div>
+<div class="show">14:00-15:00 H:SO Show</div>
+<div class="show">15:00-17:00 Sunday Shakedown</div>
+<div class="show">17:00-18:00 Mixxriddim</div>
+<div class="show">18:00-20:00 Sunday Soul Sessions</div>
+<div class="show">20:00-22:00 Sunday Shuffle</div>
+<div class="show">22:00-00:00 Dub-Chill</div>
+</div>
+
+<div class="contact">
+<h2>CONTACT THE STUDIO</h2>
+<p>Email: studio@toohotradio.net</p>
+<p>Text UK: 07418 373373</p>
+<p>Text USA: +1 (424) 437 3373</p>
+</div>
+
+<script>
+function toggle(el){
+let next = el.nextElementSibling;
+next.style.display = next.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
